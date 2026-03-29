@@ -1,0 +1,10 @@
+[
+    {
+        "label": "air_purifier",
+        "device": "air_purifier",
+        "start": 10.0,
+        "end": 20.0,
+        "trigger_count": 183,
+        "order": 1
+    }
+]
